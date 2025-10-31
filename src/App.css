@@ -1,0 +1,43 @@
+
+.dropdown{
+    display: inline-block;
+}
+.dropbtn{
+    background-color: hsl(220, 14%, 36%);
+    color: #fff;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.dropbtn:focus{
+    outline: 2px solid hsl(220, 90%, 60%);
+}
+.content{
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    background-color: #fff;
+    min-width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    padding: 6px;
+    z-index: 20;
+    max-height: 300px;
+    overflow-y: auto;
+}
+.city-item{
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.city-item:hover,
+.city-item:focus{
+    background: hsl(220, 14%, 96%);
+}

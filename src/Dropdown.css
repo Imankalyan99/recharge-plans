@@ -1,0 +1,171 @@
+.recharge-selector {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.title {
+    color: #1a1a1a;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+.operator-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.operator-card {
+    padding: 1.5rem;
+    background: #ffffff;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.operator-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.operator-card.active {
+    border-color: #228be6;
+    background: #e7f5ff;
+}
+
+.select-button:hover {
+    background: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.select-button span {
+    font-size: 1rem;
+    color: #495057;
+}
+
+.arrow {
+    width: 24px;
+    height: 24px;
+    fill: #495057;
+    transition: transform 0.2s ease;
+}
+
+.arrow.open {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    margin-top: 0.5rem;
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.menu-item {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: none;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #495057;
+}
+
+.menu-item:hover {
+    background: #f8f9fa;
+}
+
+.operator-logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1rem;
+}
+
+.operator-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.plans-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.plan-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.plan-amount {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #228be6;
+    margin-bottom: 1rem;
+}
+
+.plan-amount::before {
+    content: '₹';
+    font-size: 1.5rem;
+    vertical-align: top;
+    margin-right: 4px;
+}
+
+.plan-detail {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    color: #495057;
+}
+
+.plan-detail svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    fill: #228be6;
+}
+
+.benefits-list {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.benefit-item::before {
+    content: '✓';
+    color: #40c057;
+    margin-right: 8px;
+    font-weight: bold;
+}
